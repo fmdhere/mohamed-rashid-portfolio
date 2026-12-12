@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Rashid | Civil Engineering</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f3d6e;--ink:#eef6ff;--dim:#b7d0ea;--line:#ffffff1c;--card:#0b3159;--hi:#ffd23f;--on:#10263f}
+:root.paper{--bg:#f3f7fb;--ink:#10263f;--dim:#48617d;--line:#10508f1a;--card:#fff;--hi:#b83b12;--on:#fff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Barlow,sans-serif;color:var(--ink);background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px) 0 0/32px 32px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px)}
+h1,h2,h3{font-family:'Barlow Semi Condensed',sans-serif;line-height:1.1}
+nav{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:16px;padding:12px 5vw;background:var(--bg);border-bottom:1px solid var(--dim)}
+a{color:inherit}
+nav a{text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--dim);padding:6px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--hi);color:var(--on);border-color:var(--hi)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+#theme{margin-left:auto}
+header,section{max-width:960px;margin:auto;padding:64px 5vw;scroll-margin-top:60px}
+header{min-height:75vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+h1{font-size:clamp(3rem,11vw,6.5rem)}
+h2{font-size:2.2rem;margin-bottom:24px;border-bottom:2px solid var(--dim);padding-bottom:6px}
+p{max-width:68ch}
+.dim{color:var(--dim)}
+#xh,#xv{position:absolute;background:var(--hi);opacity:.5;pointer-events:none}
+#xh{left:0;right:0;height:1px;top:-9px}#xv{top:0;bottom:0;width:1px;left:-9px}
+#pos{position:absolute;right:5vw;bottom:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.stat{flex:1 1 150px;border-left:2px solid var(--hi);padding-left:14px}
+.stat b{font:700 3rem 'Barlow Semi Condensed';display:block}
+.box{background:var(--card);border:1px solid var(--dim);padding:20px;margin-bottom:12px}
+ul{padding-left:20px}
+.chip{border:1px solid var(--dim);padding:5px 12px;background:var(--card);transition:opacity .2s}
+.chip.off{opacity:.2}
+summary{cursor:pointer;font:600 1.25rem 'Barlow Semi Condensed'}
+details p{margin-top:10px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#work">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#awards">Achievements</a><a href="#contact">Contact</a><button id="theme">Switch to drawing sheet</button></nav>
+<header id="hero">
+<div id="xh"></div><div id="xv"></div>
+<h1>Mohamed Rashid</h1>
+<p style="font-size:1.3rem">Final-year civil engineering student with site experience in railway, metro and infrastructure works.</p>
+<div class="row"><a href="mailto:mrashidhere01@gmail.com"><button>Email me</button></a><a href="#work"><button>See my site experience</button></a></div>
+<span id="pos" aria-hidden="true">X 0  Y 0</span>
+</header>
+<section id="about">
+<h2>About</h2>
+<p>Skilled in structural and site execution, RCC, reinforcement detailing, BBS, surveying and drawing interpretation. Proficient in Revit, AutoCAD, SketchUp and Enscape, with a strong interest in BIM and 3D modelling.</p>
+<div class="row"><div class="stat"><b data-n="8.9" data-d="1">8.9</b>CGPA</div><div class="stat"><b data-n="3">3</b>site placements</div><div class="stat"><b data-n="5">5</b>languages</div></div>
+<div class="box"><h3>B.E. Civil Engineering, 2023 to 2027</h3><p>St. Xavier’s Catholic College of Engineering, Chunkankadai. CGPA 8.9</p></div>
+<div class="box"><h3>Schooling up to Higher Secondary (PCMB), 2011 to 2023</h3><p>International Indian School, Dammam, Saudi Arabia</p></div>
+</section>
+<section id="work">
+<h2>Experience</h2>
+<div class="row" id="tabs"></div>
+<div class="box" id="job" aria-live="polite"></div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="row" id="filters"></div>
+<div class="row" id="chips"></div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<details class="box"><summary>Prefabricated housing for tribal communities</summary><p>A cost-effective prefabricated housing project for tribal communities in Kanyakumari, selected and funded for prototype development.</p></details>
+<details class="box"><summary>Luxury villa for KPRIET</summary><p>Detailed architectural, structural and 3D model of a luxury villa.</p></details>
+<details class="box"><summary>Sustainable HQ and kiosk café</summary><p>Design of a sustainable headquarters building and a kiosk café.</p></details>
+</section>
+<section id="awards">
+<h2>Achievements</h2>
+<ul><li>Best Communicator of the Batch, SXCCE</li><li>1st Prize, Sustainable Building Design Contest, Tech Fest, Nagercoil</li><li>1st Prize, Interior and Exterior Design Contest, KPR Institute of Technology, Coimbatore</li><li>2nd Prize, Café Design Competition, Dream Zone, Chennai</li><li>3rd Prize, Eco Design Contest, Sri Shakthi Institute of Technology, Coimbatore</li><li>Semi-finalist, National BIM Contest by L&amp;T</li><li>Finalist, International Design Competition (IDC)</li></ul>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Nagercoil, Tamil Nadu. I speak English, Tamil, Hindi, Malayalam and Arabic.</p>
+<div class="row"><button id="copy">Copy email address</button><a href="mailto:mrashidhere01@gmail.com">mrashidhere01@gmail.com</a></div>
+</section>
+<script>
+const $=s=>document.querySelector(s);
+const jobs=[
+['RSR Infra','New BG Line Project, Southern Railways','June to July 2026','Worked on minor bridges, retaining walls, toe walls and drains, handling site execution, surveying, BBS, RCC, QC, RFIs and progress reporting with Auto Level and Total Station.'],
+['KEC International','Chennai Metro Phase II Expansion, CMRL','December 2025 to January 2026','Exposure to top-down construction for ballastless tracks. Assisted in flash butt welding, AT welding, GSF technique, casting, QA/QC, USFD testing, excavation, piling, piers, viaduct construction and erection.'],
+['PWD Tamil Nadu','Kanyakumari','June to July 2025','Drawing interpretation, layout marking, quantity estimation, reinforcement detailing, concrete work, contractor coordination, quality checks, material handling and site safety.']];
+function show(i){const j=jobs[i];$('#job').innerHTML=`<h3>${j[1]}</h3><p class="dim">${j[2]}</p><p>${j[3]}</p>`;[...$('#tabs').children].forEach((b,k)=>b.setAttribute('aria-pressed',k==i))}
+jobs.forEach((j,i)=>{const b=document.createElement('button');b.textContent=j[0];b.onclick=()=>show(i);$('#tabs').append(b)});show(0);
+const skills={'Design and BIM':['AutoCAD','Revit Architecture','Revit Structure','SketchUp','Enscape','Lumion','MS Office'],'Site and construction':['Total Station','Auto Level','Survey and alignment','RCC','BBS','Quality control','BLT construction','Flash butt welding','Casting supervision','RFI documentation','Progress reporting','Material estimation']};
+for(const [g,l] of Object.entries(skills))l.forEach(s=>{const c=document.createElement('span');c.className='chip';c.dataset.g=g;c.textContent=s;$('#chips').append(c)});
+['All',...Object.keys(skills)].forEach((g,i)=>{const b=document.createElement('button');b.textContent=g;b.setAttribute('aria-pressed',!i);b.onclick=()=>{[...$('#filters').children].forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('off',g!='All'&&c.dataset.g!=g))};$('#filters').append(b)});
+$('#hero').onpointermove=e=>{const r=$('#hero').getBoundingClientRect(),x=Math.round(e.clientX-r.left),y=Math.round(e.clientY-r.top);$('#xh').style.top=y+'px';$('#xv').style.left=x+'px';$('#pos').textContent=`X ${x}  Y ${y}`};
+$('#theme').onclick=e=>{const p=document.documentElement.classList.toggle('paper');e.target.textContent=p?'Switch to blueprint':'Switch to drawing sheet'};
+$('#copy').onclick=e=>navigator.clipboard.writeText('mrashidhere01@gmail.com').then(()=>e.target.textContent='Email address copied',()=>e.target.textContent='Copy failed, select the address');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const o=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;o.unobserve(en.target);const el=en.target,n=+el.dataset.n,d=+el.dataset.d||0;let t=0;const id=setInterval(()=>{t++;el.textContent=(n*t/30).toFixed(d);if(t>=30)clearInterval(id)},30)}));document.querySelectorAll('[data-n]').forEach(el=>o.observe(el))}
+</script>
+</body>
+</html>
